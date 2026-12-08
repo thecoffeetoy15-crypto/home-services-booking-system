@@ -1,0 +1,8 @@
+﻿node_modules/
+supabase/.temp/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+supabase/.temp/
